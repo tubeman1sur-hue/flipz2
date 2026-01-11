@@ -1,0 +1,15 @@
+{
+  "name": "flipZ 楽譜",
+  "short_name": "flipZ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0f10",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAAAQCAYAAABAfUpaAAAAF0lEQVR42mNgGAWjYBSMglEwCjAAAJcAARxC7u6kAAAAAElFTkSuQmCC",
+      "sizes": "64x16",
+      "type": "image/png"
+    }
+  ]
+}
